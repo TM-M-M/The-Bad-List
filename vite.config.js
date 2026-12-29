@@ -31,7 +31,6 @@ export default defineConfig({
   nitro: {
     baseURL: "/",
   },
-  },
   resolve: {
     alias: [
       { find: "@/assets", replacement: path.resolve(process.cwd(), "assets") },
