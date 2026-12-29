@@ -12,7 +12,7 @@ export default defineConfig({
     tailwindcss(),
     tanstackStart({
       router: {
-        basepath: "/The-Bad-List"
+        basepath: "/The-Bad-List",
         routesDirectory: "../js/pages",
         generatedRouteTree: "routeTree.gen.ts",
       },
