@@ -8,7 +8,7 @@ export const getRouter = () => {
 
   return createRouter({
     routeTree,
-    basepath: "/RLDL---V2",
+    basepath: "/The-Bad-List",
     context: { queryClient },
     scrollRestoration: true,
     defaultPreloadStaleTime: 0,
