@@ -29,7 +29,7 @@ export default defineConfig({
      react(),
   ],
   nitro: {
-    baseURL: "/",
+    baseURL: "/The-Bad-List/",
   },
   resolve: {
     alias: [
