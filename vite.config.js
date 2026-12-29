@@ -25,8 +25,8 @@ export default defineConfig({
       },
       server: { entry: "server" },
     }),
+  nitro(),
     react(),
-    nitro(),
   ],
   resolve: {
     alias: [
