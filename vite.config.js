@@ -26,11 +26,11 @@ export default defineConfig({
       server: { entry: "server" },
     }),
   nitro(),
-    react(),
+     react(),
   ],
-    ],
   nitro: {
     baseURL: "/",
+  },
   },
   resolve: {
     alias: [
