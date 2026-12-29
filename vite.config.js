@@ -17,7 +17,7 @@ export default defineConfig({
         generatedRouteTree: "routeTree.gen.ts",
       },
       prerender: {
-        enabled: true,
+        enabled: false,
         autoSubfolderIndex: true,
         autoStaticPathsDiscovery: true,
         crawlLinks: true,
