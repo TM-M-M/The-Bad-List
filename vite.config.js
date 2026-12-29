@@ -7,12 +7,12 @@ import { nitro } from "nitro/vite";
 import path from "node:path";
 
 export default defineConfig({
-  base: "/RLDL---V2/",
+  base: "/The-Bad-List/",
   plugins: [
     tailwindcss(),
     tanstackStart({
       router: {
-        basepath: "/RLDL---V2",
+        basepath: "/The-Bad-List"
         routesDirectory: "../js/pages",
         generatedRouteTree: "routeTree.gen.ts",
       },
